@@ -1,5 +1,9 @@
 # Pagespeed-builder
 
+> [!WARNING]
+> **Project Discontinued**  
+> This repository is not in active use anymore. No further development is planned.
+
 Script / Dockerfile for building a debian package containing [google pagespeed](https://developers.google.com/speed/pagespeed/module/) as a dynamic module for nginx.
 
 # Build
